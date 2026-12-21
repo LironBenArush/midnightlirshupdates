@@ -1,0 +1,90 @@
+{
+  "games": [
+    {
+      "id": "kablob",
+      "name": "Kablob!",
+      "page": "/kablob.html",
+      "theme": "page-kablob",
+      "links": [
+        {
+          "label": "Wishlist on Steam",
+          "url": "https://store.steampowered.com/app/5678700/",
+          "primary": true
+        },
+        {
+          "label": "Join the Discord",
+          "url": "https://discord.gg/t7Qq792f7p"
+        }
+      ]
+    },
+    {
+      "id": "after-state",
+      "name": "After-State",
+      "page": "/after-state.html",
+      "theme": "page-afterstate",
+      "links": [
+        {
+          "label": "Play free",
+          "url": "https://www.after-state.com",
+          "primary": true
+        },
+        {
+          "label": "Join the Discord",
+          "url": "https://discord.gg/t7Qq792f7p"
+        }
+      ]
+    },
+    {
+      "id": "slime-unchained",
+      "name": "Slime Unchained",
+      "links": [
+        {
+          "label": "Join the Discord",
+          "url": "https://discord.gg/t7Qq792f7p",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "studio",
+      "name": "Midnight Lirsh",
+      "page": "/",
+      "links": [
+        {
+          "label": "Join the Discord",
+          "url": "https://discord.gg/t7Qq792f7p",
+          "primary": true
+        }
+      ]
+    }
+  ],
+  "types": [
+    {
+      "id": "devlog",
+      "name": "Devlog"
+    },
+    {
+      "id": "announcement",
+      "name": "Announcement"
+    },
+    {
+      "id": "update",
+      "name": "Update"
+    },
+    {
+      "id": "event",
+      "name": "Event"
+    }
+  ],
+  "posts": [
+    {
+      "slug": "after-state-2026-12-16",
+      "title": "After-State Devlog",
+      "date": "2026-12-16",
+      "game": "after-state",
+      "type": "devlog",
+      "summary": "New zones and quests, play with friends, Collect / Fuse / Claim All, gear stats that finally count, an Arena retune and a long list of fixes.",
+      "cover": "/assets/img/afterstate-hero.webp"
+    }
+  ]
+}
