@@ -57,7 +57,8 @@ if (errors.length) {
   process.exit(1);
 }
 
-posts.sort((a, b) => (a.date === b.date ? a.slug.localeCompare(b.slug) : b.date.localeCompare(a.date)));
+// Newest first. Same day: by file name, reversed (e.g. ...-11-25-ice-rink above ...-11-25-arcade).
+posts.sort((a, b) => b.date.localeCompare(a.date) || b.slug.localeCompare(a.slug));
 writeFileSync(join(root, 'index.json'), JSON.stringify({ games, types, posts }, null, 2) + '\n');
 console.log(`index.json: ${posts.length} post(s)`);
 for (const p of posts) console.log(`  ${p.date}  ${p.game.padEnd(16)} ${p.type.padEnd(13)} ${p.slug}`);

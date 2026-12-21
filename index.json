@@ -85,6 +85,96 @@
       "type": "devlog",
       "summary": "New zones and quests, play with friends, Collect / Fuse / Claim All, gear stats that finally count, an Arena retune and a long list of fixes.",
       "cover": "/assets/img/afterstate-hero.webp"
+    },
+    {
+      "slug": "kablob-2026-12-12",
+      "title": "The game finally has sound!",
+      "date": "2026-12-12",
+      "game": "kablob",
+      "type": "devlog",
+      "summary": "Meet David Pinhas, who's making all the music and sound for Kablob! The first sounds and two music tracks are in.",
+      "cover": "images/kablob-2026-12-12.webp"
+    },
+    {
+      "slug": "kablob-2026-12-08",
+      "title": "Round 2 of polish",
+      "date": "2026-12-08",
+      "game": "kablob",
+      "type": "devlog",
+      "summary": "Fancier skins, floating hats, real bomb fuses, KO splats in your colors, a new Arcade screen, a clearer tutorial and 17 Steam achievements.",
+      "cover": "images/kablob-2026-12-08.webp"
+    },
+    {
+      "slug": "kablob-2026-12-02",
+      "title": "My blobs got a wardrobe",
+      "date": "2026-12-02",
+      "game": "kablob",
+      "type": "devlog",
+      "summary": "Over a hundred cosmetics - skins, hats, bomb skins, trails, emotes and victory dances - with rarities and a mystery box with the odds on screen.",
+      "cover": "images/kablob-2026-12-02.webp"
+    },
+    {
+      "slug": "kablob-2026-12-01",
+      "title": "You asked, I fixed it - the giant world update",
+      "date": "2026-12-01",
+      "game": "kablob",
+      "type": "devlog",
+      "summary": "After your comments on the arena makeover, the blobs are now tiny on a giant kitchen table - and every arena got new kinds of blocks.",
+      "cover": "images/kablob-2026-12-01.webp"
+    },
+    {
+      "slug": "kablob-2026-11-30",
+      "title": "New arena look (before / after)",
+      "date": "2026-11-30",
+      "game": "kablob",
+      "type": "devlog",
+      "summary": "No new features this time - every world gets its own materials, you can finally tell which blocks break, and there's a new Jungle arena.",
+      "cover": "images/kablob-2026-11-30.webp"
+    },
+    {
+      "slug": "kablob-2026-11-25-ice-rink",
+      "title": "World 4, the Ice Rink",
+      "date": "2026-11-25",
+      "game": "kablob",
+      "type": "devlog",
+      "summary": "Arcade's fourth world - belly-sliding penguins, snowball-throwing snowmen, falling icicles and Baron Blizzard.",
+      "cover": "images/kablob-2026-11-25-ice-rink.webp"
+    },
+    {
+      "slug": "kablob-2026-11-25-arcade",
+      "title": "Arcade mode + World 3, the Sandbox",
+      "date": "2026-11-25",
+      "game": "kablob",
+      "type": "devlog",
+      "summary": "Something to play when your friends are offline - Arcade mode, and its third world with moles, crabs and a boss.",
+      "cover": "images/kablob-2026-11-25-arcade.webp"
+    },
+    {
+      "slug": "kablob-2026-11-23",
+      "title": "I built a map editor!",
+      "date": "2026-11-23",
+      "game": "kablob",
+      "type": "devlog",
+      "summary": "Paint your own arena block by block, turn on mirror mode to keep it fair, and play it with bots or friends.",
+      "cover": "images/kablob-2026-11-23.webp"
+    },
+    {
+      "slug": "kablob-2026-11-19",
+      "title": "Killing the leader is worth more now",
+      "date": "2026-11-19",
+      "game": "kablob",
+      "type": "devlog",
+      "summary": "New Death Match scoring - kills give 2 points, deaths cost 1, and the player in the lead wears a crown worth 3.",
+      "cover": "images/kablob-2026-11-19.webp"
+    },
+    {
+      "slug": "kablob-2026-11-18",
+      "title": "I'm making a chaotic online party game",
+      "date": "2026-11-18",
+      "game": "kablob",
+      "type": "devlog",
+      "summary": "The first Kablob! devlog. Chaos Death Match - eight blobs, way too many bombs and instant respawns.",
+      "cover": "images/kablob-2026-11-18.webp"
     }
   ]
 }
