@@ -7,7 +7,7 @@ summary: Arcade's fourth world - belly-sliding penguins, snowball-throwing snowm
 cover: images/kablob-2026-11-25-ice-rink.webp
 ---
 
-https://www.youtube.com/shorts/JHVOAovfAp4
+https://www.youtube.com/shorts/EHZbDVfk2BA
 
 Arcade just got its fourth world. Welcome to **the Ice Rink!**
 
